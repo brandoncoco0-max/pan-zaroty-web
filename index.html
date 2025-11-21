@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAN ZAROTY - Requisitos Contables</title>
+    <style>
+        /* CSS para un diseño simple y limpio */
+        :root {
+            --color-principal: #6A451F; /* Café oscuro, color de panadería */
+            --color-acento: #FFD700;   /* Dorado/Trigo */
+            --color-fondo: #FDFDFD;
+            --color-texto: #333;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--color-principal);
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--color-acento);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: var(--color-principal);
+            border-bottom: 2px solid var(--color-acento);
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+        
+        /* Estilos de la Tabla de Requisitos */
+        #requisitos-legales table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        #requisitos-legales th, #requisitos-legales td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        #requisitos-legales th {
+            background-color: var(--color-principal);
+            color: white;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        #requisitos-legales tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        #requisitos-legales tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        .pdf-link a {
+            color: var(--color-principal);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .pdf-link a:hover {
+            text-decoration: underline;
+        }
+
+        /* Notas Importantes */
+        .nota {
+            background-color: #fff9c4;
+            border-left: 5px solid var(--color-acento);
+            padding: 15px;
+            margin: 20px 0;
+            font-style: italic;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🥖 PAN ZAROTY</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#dueno">El Dueño</a>
+            <a href="#requisitos">Requisitos Legales</a>
+        </nav>
+    </header>
+
+    <div class="container" id="inicio">
+        <h2>Bienvenido a PAN ZAROTY</h2>
+        <p>Somos una nueva empresa de panadería y pastelería con el compromiso de cumplir con todas las normativas legales y contables para operar de manera transparente y eficiente. A continuación, encontrará la documentación administrativa esencial.</p>
+    </div>
+
+    <div class="container" id="dueno">
+        <h2>👨‍💼 Información del Propietario</h2>
+        <p><strong>Nombre del Dueño:</strong> Brandon Jorge Quispe Leaños</p>
+        <p><strong>Razón Social del Negocio:</strong> PAN ZAROTY</p>
+        <p><strong>Actividad:</strong> Panadería (Objeto Comercial: Actividad Comercial)</p>
+        <p>PAN ZAROTY se fundó el 17 de noviembre de 2025 y está en proceso de consolidación de todos los documentos requeridos por el Buró de Contabilidad.</p>
+    </div>
+
+    <div class="container" id="requisitos">
+        <h2>📋 Requisitos del Buró de Contabilidad</h2>
+        <div class="nota">
+            <strong>IMPORTANTE:</strong> Las fechas de presentación son <strong>INPOSTERGABLES</strong>. La columna "Enlace al PDF" es un ejemplo; estos enlaces deben ser reemplazados por las rutas reales de tus documentos.
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>N°</th>
+                    <th>Documento / Requisito</th>
+                    <th>Fecha Límite</th>
+                    <th>Área</th>
+                    <th>Enlace al PDF</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td colspan="5" style="background-color: #eee; font-weight: bold;">BURO DE CONTABILIDAD (ORDEN DE PRESENTACIÓN DE DOCUMENTOS EN EL TRABAJO)</td></tr>
+                <tr><td>1</td><td>Nombre y Razón Social de la Empresa</td><td></td><td></td><td class="pdf-link"><a href="documentos/nombre_razon_social.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>2</td><td>Objeto Comercial (Actividad Comercial)</td><td></td><td></td><td class="pdf-link"><a href="documentos/objeto_comercial.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>3</td><td>Dirección</td><td>05 DE SEPTIEMBRE</td><td></td><td class="pdf-link"><a href="documentos/direccion_fecha.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>4</td><td>FORMULARIO DE HOMONIMIA FORM. 010</td><td></td><td></td><td class="pdf-link"><a href="documentos/formulario_homonimia.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>5</td><td>TESTIMONIO DE CONSTITUCIÓN</td><td></td><td></td><td class="pdf-link"><a href="documentos/testimonio_constitucion.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>6</td><td>PODER ESPECIAL DEL REPRESENTANTE LEGAL</td><td></td><td></td><td class="pdf-link"><a href="documentos/poder_representante_legal.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>7</td><td>BALANCE DE APERTURA</td><td></td><td></td><td class="pdf-link"><a href="documentos/balance_apertura.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>8</td><td>INSCRIPCIÓN AL PADRÓN BIOMÉTRICO DIGITAL</td><td>26 DE SEPTIEMBRE</td><td></td><td class="pdf-link"><a href="documentos/padron_biometrico.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>9</td><td>CROQUIS DEL DOMICILIO FISCAL Y DOMICILIO HABITUAL</td><td></td><td></td><td class="pdf-link"><a href="documentos/croquis_domicilios.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>10</td><td>MATRÍCULA DE COMERCIO SEPREC</td><td>22 DE SEPTIEMBRE</td><td></td><td><a href="documentos/matricula_comercio.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>11</td><td>CERTIFICADO DE NO ADEUDO MUNICIPAL</td><td></td><td></td><td class="pdf-link"><a href="documentos/certificado_no_adeudo.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>12</td><td>CERTIFICADO DE EXIBICIÓN DE EMISIÓN DE FACTURA CON FOTOGRAFÍA</td><td></td><td></td><td class="pdf-link"><a href="documentos/certificado_facturas.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>13</td><td>REQUISITOS FOTOCOPIA DE FACTURA DE LUZ</td><td></td><td></td><td class="pdf-link"><a href="documentos/reequisitos_facturas.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>14</td><td>FOTOCOPIA DE CÉDULA DE IDENTIDAD DE PROPIETARIO(A) O REPRESENTANTE LEGAL</td><td></td><td></td><td class="pdf-link"><a href="documentos/cedula_identidad.pdf" target="_blank">Ver</a></td></tr>
+                
+                <tr><td colspan="5" style="background-color: #eee; font-weight: bold;">DOSIFICACIÓN</td></tr>
+                <tr><td>15</td><td>SOLICITUD DE DOSIFICACIÓN DE FACTURAS LLENADO EL FORM 1500</td><td></td><td></td><td class="pdf-link"><a href="documentos/solicitud_dosificacion.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>16</td><td>REPORTE DE LA IMPRENTA O TALONARIO DE VENTAS</td><td></td><td></td><td class="pdf-link"><a href="documentos/reporte_imprenta.pdf" target="_blank">Ver</a></td></tr>
+
+                <tr><td colspan="5" style="background-color: #eee; font-weight: bold;">GOBIERNO MUNICIPAL</td></tr>
+                <tr><td>17</td><td>TRÁMITE DE LICENCIA DE FUNCIONAMIENTO GOBIERNO MUNICIPAL</td><td></td><td></td><td class="pdf-link"><a href="documentos/licencia_funcionamiento.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>18</td><td>CERTIFICADO DE LICENCIA DE FUNCIONAMIENTO OTORGADO POR GOBIERNO MUNICIPAL</td><td></td><td></td><td class="pdf-link"><a href="documentos/certificado_funcionamiento.pdf" target="_blank">Ver</a></td></tr>
+                
+                <tr><td colspan="5" style="background-color: #eee; font-weight: bold;">MIN. DE TRABAJO</td></tr>
+                <tr><td>19</td><td>REGISTRO OBLIGATORIO DE EMPLEADORES MIN. DE TRABAJO</td><td></td><td></td><td class="pdf-link"><a href="documentos/registro_empleadores.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>20</td><td>CERTIFICADO DE REGISTRO DE EMPLEADORES</td><td></td><td></td><td class="pdf-link"><a href="documentos/certificado_empleadores.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>21</td><td>TRÁMITE EN LA GESTORA</td><td></td><td></td><td class="pdf-link"><a href="documentos/gestora.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>22</td><td>REGISTRO DE EMPLEADORES LLENADO EL FORMULARIO</td><td></td><td></td><td class="pdf-link"><a href="documentos/registro_empleadores.pdf" target="_blank">Ver</a></td></tr>
+                
+                <tr><td colspan="5" style="background-color: #eee; font-weight: bold;">SENASAG (OPCIONAL)</td></tr>
+                <tr><td>23</td><td>TRÁMITE DE SENASAG</td><td></td><td></td><td class="pdf-link"><a href="documentos/tramite_senasag.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>24</td><td>REGISTRO SANITARIO (Paso del Trámite)</td><td></td><td></td><td class="pdf-link"><a href="documentos/registro_sanitario.pdf" target="_blank">Ver</a></td></tr>
+                
+                <tr><td colspan="5" style="background-color: #eee; font-weight: bold;">CONTABILIDAD Y ESTADOS FINANCIEROS</td></tr>
+                <tr><td>25</td><td>CAJA NACIONAL DE SALUD</td><td>29 DE SEPTIEMBRE</td><td></td><td class="pdf-link"><a href="documentos/caja_salud.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>26</td><td>REGISTRO A LA CÁMARA DE COMERCIO Y SERVICIOS - OPCIONAL</td><td></td><td></td><td class="pdf-link"><a href="documentos/registro_comercio.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>27</td><td>REGISTRO CONTABLE DE EGRESOS/INGRESOS/COMPROBANTES (acompañar los comprobantes de Diario, Ingreso y Egreso)</td><td></td><td></td><td class="pdf-link"><a href="documentos/registro_contable.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>28</td><td>REGISTRO CONTABLE DE COMPRAS/VENTAS</td><td></td><td></td><td class="pdf-link"><a href="documentos/registros_ventas_compras.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>29</td><td>LIBRO MAYOR DE REGISTROS DEL LIBRO DIARIO</td><td></td><td></td><td class="pdf-link"><a href="documentos/libro_mayor.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>30</td><td>Registro de Ajustes</td><td>*** ELABORAR LOS EEFF AL 31 DE OCTUBRE</td><td></td><td><a href="documentos/registro_ajustes.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>31</td><td>LIBRO MAYOR FINAL</td><td></td><td></td><td class="pdf-link"><a href="documentos/libro_final.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>32</td><td>HOJA DE TRABAJO DE 12 COLUMNAS</td><td></td><td></td><td class="pdf-link"><a href="documentos/hoja_trabajo.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td>33</td><td>ESTADOS FINANCIEROS CON RESULTADOS Y BALANCE</td><td>13 DE OCTUBRE</td><td></td><td class="pdf-link"><a href="documentos/estados_financieros.pdf" target="_blank">Ver</a></td></tr>
+                <tr><td colspan="5" style="background-color: var(--color-principal); color: white; font-weight: bold; text-align: center;">FIN DE LA PRESENTACIÓN DE TRABAJOS</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
